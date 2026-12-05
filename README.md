@@ -1,5 +1,22 @@
 # DC-Circuit-simulator
 First Semester EC Project - DC Circuit Simulator
+A browser-based DC circuit simulator built in plain **HTML, CSS, and JavaScript** using Nodal Analysis ($G \cdot V = I$).
+
+## Current Status
+- **Stage 0 (Setup):** Initial project folder structure created.
+
+## Folder Structure
+- `index.html` — Single-page web app layout
+- `styles.css` — Styling for toolbar, schematic grid, and results panel
+- `js/circuitModel.js` — Circuit data model (components, wires, state)
+- `js/validation.js` — Error checking (missing ground, floating nodes, shorted sources)
+- `js/solver.js` — Nodal analysis ($G \cdot V = I$) DC solver
+- `js/editor.js` — Interactive schematic grid editor
+- `js/animation.js` — Moving current dots and live labels
+- `js/main.js` — Entry point connecting UI and simulation modules
+- `tests/solverTests.js` — Solver verification tests against hand calculations
+- `PROMPTS.md` — Log of AI prompts used and outcomes
+
 # Prompt Log (`PROMPTS.md`)
 
 This file records every AI prompt used while building the DC Circuit Simulator, along with whether it worked and what was verified.
